@@ -1,0 +1,12 @@
+[package]
+name = "fox-quantum-vault"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+publish = false
+description = "Offline Safe-Share review and one-use policy simulation with fictional records"
+
+[[bin]]
+name = "qvault"
+path = "src/main.rs"
