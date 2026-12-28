@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>FOX QuantumVault · Safe-Share demo</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4f3ee;color:#102c33;margin:0;font:16px/1.55 system-ui,sans-serif}
+main{width:min(780px,92%);margin:auto;padding:32px 0 52px}
+header,summary{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:0 0 16px;border-bottom:1px solid #b4c4bf;flex-wrap:wrap}
+header strong{font-size:19px;letter-spacing:-.6px}
+header strong{display:flex;align-items:center;gap:.65rem}
+header strong:before{content:"";width:.76rem;height:.76rem;border:.26rem solid #186154;outline:.14rem solid #e1753c;outline-offset:.16rem;border-radius:.24rem;margin-inline:.3rem}
+header small,code{font:600 13px/1.6 ui-monospace,monospace}
+header small{letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;letter-spacing:-.04em;margin:32px 0 12px}
+h2{font-size:23px;letter-spacing:-.03em;margin:25px 0 8px}
+p{margin:8px 0 16px}
+aside{padding:18px 20px;border-radius:12px;background:#10343d;color:white}
+aside p{margin:4px 0}aside small{color:#c7e7df}
+details{background:white;border:1px solid #d1dcd6;border-radius:12px;padding:0 18px;margin:9px 0}
+summary{cursor:pointer;padding:16px 0;font-weight:650}summary::-webkit-details-marker{display:none}
+summary:before{content:"+";font-size:20px;line-height:1}details[open] summary:before{content:"−"}
+summary span{flex:1;overflow-wrap:anywhere}summary b{padding:3px 9px;border-radius:6px;font-size:13px}
+summary:focus-visible{outline:3px solid #156695;outline-offset:2px}
+.ok{color:#145c3f;background:#dbf3e8}.deny{color:#842b1e;background:#fae8dc}
+details p{margin-top:0}details div{font-weight:600}code{display:block;margin:6px 0 18px;color:#41636a}
+footer{margin-top:24px;color:#435b61;font-size:14px}
+</style>
+</head>
+<body><main>
+<header><strong>FOX QuantumVault</strong><small>Offline demo</small></header>
+<h1>What can the tool read?</h1>
+<p>A fictional upload failed. A support tool needs the build number and timeout, but the incident also includes an account, a host and a credential. Explore ten simulated requests below.</p>
+<aside><strong>Safe-Share review</strong><p>The mock reviewer permits one local summary read for one record and one tool.</p><small>Account omitted &middot; Host omitted &middot; Credential omitted</small></aside>
+<h2>Compare the outcomes</h2>
+<p>Open any scenario for the decision and returned fields. These are precomputed examples. Opening a scenario never grants access.</p>
+<details open><summary><span>Before review</span><b class="deny">Denied</b></summary><p>An opaque handle alone cannot grant access. The mock reviewer has not approved a read.</p><div>No record fields returned.</div><code>review_required</code></details><details open><summary><span>One approved summary</span><b class="ok">Local read</b></summary><p>The intended local tool receives two numbers from the reviewed snapshot, once.</p><div>Build 482 &middot; Upload timed out after 30 seconds.</div><code>summary_only</code></details><details><summary><span>Different origin</span><b class="deny">Denied</b></summary><p>The request came from a different origin than the one in the demo policy.</p><div>No record fields returned.</div><code>wrong_origin</code></details><details><summary><span>Different tool</span><b class="deny">Denied</b></summary><p>The request asks for the original record instead of the permitted summary.</p><div>No record fields returned.</div><code>wrong_tool</code></details><details><summary><span>Different record handle</span><b class="deny">Denied</b></summary><p>The handle points to a different fictional record.</p><div>No record fields returned.</div><code>wrong_handle</code></details><details><summary><span>Redirect requested</span><b class="deny">Denied</b></summary><p>The request proposes a new destination. The mock tool never follows redirects.</p><div>No record fields returned.</div><code>redirect</code></details><details><summary><span>Extra instructions</span><b class="deny">Denied</b></summary><p>Any additional text is rejected. This check does not attempt to understand instructions.</p><div>No record fields returned.</div><code>unexpected_text</code></details><details><summary><span>Review expired</span><b class="deny">Denied</b></summary><p>The session has reached the end of its simulated time window.</p><div>No record fields returned.</div><code>expired</code></details><details><summary><span>Review revoked</span><b class="deny">Denied</b></summary><p>The reviewer withdrew permission before the read.</p><div>No record fields returned.</div><code>revoked</code></details><details><summary><span>Second use</span><b class="deny">Denied</b></summary><p>The one permitted read already consumed this session. A fresh review is required.</p><div>No record fields returned.</div><code>already_used</code></details>
+<footer>Engineering preview with fictional data only. No personal files, passwords or network connections are needed. This demo does not encrypt or store data, contact an AI service or provide post-quantum protection.</footer>
+</main></body></html>
+
