@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/logo.svg" width="180" alt="FOX QuantumVault logo: a pale square inside an orange one" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg" />
+    <img src="assets/logo.svg" width="180" alt="FOX QuantumVault logo: a small square inside an orange one" />
+  </picture>
   <h1>FOX QuantumVault</h1>
   <p><em>Safe-Share policy preview for fictional data.</em></p>
 
