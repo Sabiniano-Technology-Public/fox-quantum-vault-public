@@ -1,8 +1,13 @@
-# FOX QuantumVault
+<div align="center">
+  <img src="assets/logo.svg" width="180" alt="FOX QuantumVault logo: a pale square inside an orange one" />
+  <h1>FOX QuantumVault</h1>
+  <p><em>Safe-Share policy preview for fictional data.</em></p>
 
-[Built with FOX Framework](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public) · [Sabiniano Technology](https://sabiniano.tech/) · [Connect with Shiy](https://links.sabiniano.tech/)
+  [Built with FOX Framework](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public) · [Sabiniano Technology](https://sabiniano.tech/) · [Connect with Shiy](https://links.sabiniano.tech/)
 
-**Safe-Share policy preview for fictional data.** Can a tool learn why an upload failed without receiving the account, host or credential? This Rust demonstration compares ten requests. One receives a two-field local summary after simulated review. The other nine receive no record fields.
+</div>
+
+Can a tool learn why an upload failed without receiving the account, host or credential? This Rust demonstration compares ten requests. One receives a two-field local summary after simulated review. The other nine receive no record fields.
 
 This is a policy experiment. It does not encrypt or store files, provide a password manager or implement post-quantum cryptography. Never use it to protect real data.
 
